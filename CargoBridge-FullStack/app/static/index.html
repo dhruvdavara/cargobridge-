@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CargoBridge | Global Freight, Connected</title>
+    <link rel="stylesheet" href="/static/style.css?v=7">
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#">Cargo<span>Bridge</span></a>
+      <nav>
+        <a href="#features">Platform</a>
+        <a href="#directory">Forwarders</a>
+        <a href="#track">Tracking</a>
+        <a href="#workspace">Workspace</a>
+      </nav>
+      <details class="mobile-nav">
+        <summary aria-label="Open navigation">Menu</summary>
+        <div class="mobile-nav-links">
+          <a href="#features">Platform</a>
+          <a href="#directory">Forwarders</a>
+          <a href="#track">Tracking</a>
+          <a href="#workspace">Workspace</a>
+        </div>
+      </details>
+      <div class="heroActions">
+        <button class="outline" id="loginBtn">Log in</button>
+        <button id="signupBtn">Create account</button>
+        <button class="outline" id="logoutBtn" hidden>Sign out</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="heroText">
+        <small>THE GLOBAL FREIGHT NETWORK</small>
+        <h1>Move goods.<br><i>Move business.</i></h1>
+        <p>Find trusted freight partners, compare shipping quotes and keep every shipment moving — all in one connected workspace.</p>
+        <button id="heroSignup">Find a freight partner</button>
+        <a href="#track">Track a shipment →</a>
+        <div class="trust">Built for importers, exporters and freight forwarders</div>
+      </div>
+      <div class="visual">
+        <div class="route-card">
+          <div class="route-card-header">
+            <span class="route-kicker"><span class="live-dot"></span>LANE OVERVIEW</span>
+            <span class="route-code">CB / 014</span>
+          </div>
+          <div class="map-art" aria-hidden="true">
+            <svg viewBox="0 0 600 260" role="presentation">
+              <path d="m52 72 26-30 47-8 22 17 36-8 18 23-19 20 9 18-25 16-32-7-17 23-28 2-12 21-33-10-19-25-2-29-18-11 5-24zm165 92 20-18 25 7 11 22-10 34-18 21-20-19-2-24zm112-130 21-26 37-3 19 14 33-5 18 19 42 1 17 23-16 17-28-9-18 18-27-4-10 21-33-5-21 17-29-15-14-26-26-6 7-20zm79 96 24-12 34 8 13 22-18 19-33-3-21-17z" fill="#dcefeb" stroke="#a9c9bf" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M151 142 C227 44, 352 39, 453 128" fill="none" stroke="#e8874a" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 11"/>
+              <circle cx="151" cy="142" r="10" fill="#087c78" stroke="#fffefa" stroke-width="5"/>
+              <circle cx="453" cy="128" r="10" fill="#e8874a" stroke="#fffefa" stroke-width="5"/>
+            </svg>
+          </div>
+          <div class="route-endpoints">
+            <div class="route-point">
+              <span class="route-node"></span>
+              <span><strong>Mumbai</strong><small>Origin · IN</small></span>
+            </div>
+            <div class="route-point">
+              <span class="route-node arrival"></span>
+              <span><strong>Rotterdam</strong><small>Destination · NL</small></span>
+            </div>
+          </div>
+          <div class="route-card-footer">
+            <span>Ocean freight · Est. transit 22 days</span>
+            <strong>GLOBAL LANE</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="steps">
+      <div><b>01</b> Find the right partner</div>
+      <div><b>02</b> Compare transparent quotes</div>
+      <div><b>03</b> Track every milestone</div>
+      <div><b>04</b> Manage documents</div>
+    </div>
+
+    <section id="features" class="section">
+      <small>ONE CONNECTED WORKFLOW</small>
+      <h2>From first quote to final delivery.</h2>
+      <p class="sub">Less chasing. More clarity. Bring the moving parts of freight coordination together.</p>
+      <div class="cards">
+        <article><b>01 / DISCOVER</b><h3>Find your forwarder</h3><p>Search providers by company, mode, trade lanes and services.</p></article>
+        <article><b>02 / COMPARE</b><h3>Compare quotes</h3><p>Review pricing, transit estimates and service details.</p></article>
+        <article><b>03 / COORDINATE</b><h3>Keep it together</h3><p>Message partners and store shipment documents in one place.</p></article>
+        <article><b>04 / DELIVER</b><h3>Follow progress</h3><p>Check shipment status with a single tracking reference.</p></article>
+      </div>
+    </section>
+
+    <section id="directory" class="directory">
+      <div>
+        <small>THE CARGOBRIDGE NETWORK</small>
+        <h2>Good logistics starts with the <i>right connection.</i></h2>
+        <p>Discover freight forwarders and build stronger shipping relationships across borders.</p>
+      </div>
+      <div class="panel">
+        <h3>Forwarder directory</h3>
+        <div class="search">
+          <input id="search" placeholder="Company, service or trade lane" aria-label="Search companies, services, or trade lanes">
+          <select id="mode" aria-label="Filter by transport mode">
+            <option value="">All modes</option>
+            <option>Sea</option>
+            <option>Air</option>
+            <option>Road</option>
+          </select>
+          <button id="searchBtn">Search</button>
+        </div>
+        <div id="results"><p>Loading forwarders…</p></div>
+      </div>
+    </section>
+
+    <section id="track" class="tracking">
+      <div>
+        <small>SHIPMENT VISIBILITY</small>
+        <h2>Where is your <i>shipment now?</i></h2>
+        <p>Enter your CargoBridge tracking reference for the latest available status.</p>
+      </div>
+      <div class="trackBox">
+        <input id="ref" placeholder="e.g. CB-A1B2C3D4" aria-label="Shipment tracking reference">
+        <button id="trackBtn">Track shipment</button>
+        <div id="trackResult">Your tracking update will appear here.</div>
+      </div>
+    </section>
+
+    <section id="workspace" class="workspace">
+      <div class="workHead">
+        <div><small>YOUR WORKSPACE</small><h2>Everything in <i>one place.</i></h2></div>
+        <div>
+          <span id="account">Sign in to access your workspace</span>
+          <button class="secondary" id="workspaceLogin" type="button">Sign in</button>
+        </div>
+      </div>
+      <p id="dashboard" class="sub"></p>
+      <div class="workGrid">
+        <article>
+          <small>SHIPMENTS</small>
+          <h3>Your shipments</h3>
+          <div id="shipments"><p>Log in to view your shipments.</p></div>
+          <form id="shipmentForm" class="stack-form" hidden>
+            <h4>Create a shipment</h4>
+            <input id="shipmentTitle" placeholder="Goods / shipment title" required maxlength="180">
+            <input id="shipmentOrigin" placeholder="Origin city or port" required maxlength="180">
+            <input id="shipmentDestination" placeholder="Destination city or port" required maxlength="180">
+            <select id="shipmentMode">
+              <option>Sea</option><option>Air</option><option>Road</option>
+            </select>
+            <button type="submit">Create shipment</button>
+            <small id="createdReference"></small>
+          </form>
+        </article>
+        <article>
+          <small>QUOTES</small>
+          <h3>Quote offers</h3>
+          <div id="quotes"><p>Log in to view quotes.</p></div>
+        </article>
+        <article id="openShipmentsPanel" hidden>
+          <small>QUOTE REQUESTS</small>
+          <h3>Open shipments</h3>
+          <div id="openShipments"></div>
+        </article>
+        <article id="profilePanel" hidden>
+          <small>YOUR DIRECTORY LISTING</small>
+          <h3>Forwarder profile</h3>
+          <form id="profileForm" class="stack-form">
+            <input id="company_name" placeholder="Company name" required maxlength="180">
+            <textarea id="description" placeholder="Company description"></textarea>
+            <input id="modes" placeholder="Modes (e.g. Sea, Air, Road)">
+            <input id="lanes" placeholder="Trade lanes">
+            <input id="services" placeholder="Services">
+            <button type="submit">Save profile</button>
+          </form>
+        </article>
+        <article id="documentsPanel" hidden>
+          <small>DOCUMENTS</small>
+          <h3>Document vault</h3>
+          <input type="file" id="file">
+          <button class="secondary" id="upload" type="button">Upload document</button>
+          <div id="docs"></div>
+        </article>
+        <article id="messagePanel" hidden>
+          <small>MESSAGES</small>
+          <h3>Partner messages</h3>
+          <div id="messages"></div>
+          <form id="messageForm" class="stack-form">
+            <input id="recipient" type="number" min="1" placeholder="Recipient user ID" required>
+            <textarea id="message" placeholder="Write a message" required maxlength="5000"></textarea>
+            <button type="submit">Send message</button>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <a class="logo" href="#">Cargo<span>Bridge</span></a>
+      <span>GLOBAL FREIGHT. BETTER CONNECTED.</span>
+      <span>© 2026 CargoBridge</span>
+    </footer>
+
+    <div class="shade" id="modal">
+      <form id="authForm" class="modal">
+        <button type="button" class="close" id="close" aria-label="Close">×</button>
+        <small>WELCOME TO CARGOBRIDGE</small>
+        <h2 id="formTitle">Create your account</h2>
+        <div id="nameWrap"><input id="name" placeholder="Full name" required maxlength="120"></div>
+        <div id="companyWrap"><input id="company" placeholder="Company (optional)" maxlength="160"></div>
+        <input id="email" type="email" placeholder="Email address" required maxlength="180">
+        <input id="password" type="password" minlength="8" maxlength="72" placeholder="Password (8+ characters)" required>
+        <select id="role">
+          <option value="shipper">Shipper / Importer / Exporter</option>
+          <option value="forwarder">Freight forwarder</option>
+        </select>
+        <button class="submit" id="submit" type="submit">Create account</button>
+        <p id="switchText"></p>
+        <div id="error" role="alert"></div>
+      </form>
+    </div>
+    <div id="toast" role="status"></div>
+    <script src="/static/app.js?v=7"></script>
+  </body>
+</html>
